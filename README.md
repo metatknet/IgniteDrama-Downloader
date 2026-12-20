@@ -6,6 +6,9 @@ Watch short dramas, save episodes for offline viewing, and pick up where you lef
 
 This guide covers version **1.0.1**. The app supports English and Khmer (ខ្មែរ). The instructions below use the English button names.
 
+### Donate
+![Donate](Donate.jpg)
+
 ## Install the app
 
 You need a 64-bit Windows PC, an internet connection to browse and download episodes, and enough free space for your videos. Some episodes require an [IgniteDrama](https://www.ignitedrama.com) account with access to that episode.
