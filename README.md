@@ -151,8 +151,3 @@ Setup can leave older versions installed. Check the version in **Settings** befo
 | The update check fails. | Check your connection and open the [release page](https://github.com/metatknet/IgniteDrama-Downloader/releases). If automatic updates are unavailable, use the latest Setup file. |
 | I still see the previous version. | Close the old instance, open the newly installed version, and check the version in **Settings → Updates and backup**. |
 
-## Uninstall
-
-Close IgniteDrama completely, including any copy running in the system tray. Open **Windows Settings → Apps → Installed apps**, find the IgniteDrama version you want to remove, and select **Uninstall**. The installer also places `Uninstall.exe` in the application folder. Downloaded videos, preferences, and watch history are preserved.
-
-For a portable copy, close the app and move any videos or backups you want to keep out of the extracted folder before deleting that folder.
