@@ -50,6 +50,8 @@ Choose **Settings → Interface and playback → Interface language → ខ្�
 
 </details>
 
+![For Coffe](screenshots/donate-coffee.jpg)
+
 ## Updates in 1.0.2
 
 The new update dialog shows the installed version, the available version and the verified download size. Choose **Later** to keep watching or **Install and quit** to pause downloads and start setup.
